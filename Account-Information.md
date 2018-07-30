@@ -1,1 +1,0 @@
-The purpose of the project is to create a solution for managing account information.
