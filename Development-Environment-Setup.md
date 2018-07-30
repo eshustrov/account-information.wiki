@@ -1,0 +1,1 @@
+On every software development computer should be a place to hold all projects. Like **~/Projects** folder in Linux or MacOS. Or **C:\Projects** folder in Windows. The folder name and location can be any, but it should be a place to hold all projects.
