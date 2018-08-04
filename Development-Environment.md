@@ -17,4 +17,8 @@ The file folder tree should look like this:
     + Projects
       + account-information
         + account-information-back-service
-             
+
+
+# Use of technologies
+
+While working with programming languages and their libraries, the best practise is to use the latest stable version available. For example, use Java 8: 1.8.0_181 and not 7 or 10. 
