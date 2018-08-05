@@ -30,8 +30,4 @@ Same tools can be utilised for different projects. For example Maven software pr
 
 This is also based on principles of DRY&KISS, meaning getting rid of unnecessary repetition. 
 
-Source code shouldn't contain anything that can be downloaded or put together from the source code.  
-
-
-
-
+Source code shouldn't contain anything that can be downloaded or put together from the source code. No binary files, with a rare exception for certificates, no IDE configuration either. 
