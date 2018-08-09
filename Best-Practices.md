@@ -1,0 +1,1 @@
+When starting to work on a new project, it is technical team's task to develop the concept of the solution and document it. Next step is for business to accept the suggested design, often with some corrections. 
